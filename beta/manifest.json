@@ -1,5 +1,5 @@
 {
-  "signature": "g0XZzlGBZnBEfECCdS+ac5ArcVf8rUatowQ6yMRhI/t1BYCNP0XFHqJi1CZPCP9sAI+zQ1OwPXRgv7bEdSIIDg==",
+  "signature": "yt3rz2xGp/Chq16PVJ5VhyXSr0m1rUqnimSfZD5IUH+WFzwcffy8mWq3t/jnAaLusgi+LV8IVisXzxDjAjwYAQ==",
   "update": {
     "channel": "beta",
     "files": [
@@ -85,7 +85,7 @@
       },
       {
         "path": "pos_core.py",
-        "sha256": "99ec69b6fb5f5eed7e54233dcca99bca0e68684088f283acfa57c2c7620ee193",
+        "sha256": "1c37affca5175d1292b99fdf722580bd74a148df61eef326674261d06be5aa2e",
         "size": 115025
       },
       {
@@ -140,18 +140,18 @@
       },
       {
         "path": "updater.py",
-        "sha256": "c8a160795cd16ba93a430dfd7c4122649b14f68e661133c7d7b2d61aa74e6ca9",
-        "size": 21668
+        "sha256": "1b4c88b97d3642eec634a2bf5d6a7019cc7d5c15e1614070369426be7e63feeb",
+        "size": 22082
       },
       {
-        "path": "web/dist/assets/index-IssDLIRm.css",
-        "sha256": "5b2f28494311085a28f3a5a7cf91d97c0c7fd421d984da412a2a7ca9109fefda",
-        "size": 675619
+        "path": "web/dist/assets/index-Cjxm1nXS.js",
+        "sha256": "5723219716588efea86ebf53e5f5309bf513012927c406dfd457ea7dae7ffb39",
+        "size": 1236649
       },
       {
-        "path": "web/dist/assets/index-UoYMtMUK.js",
-        "sha256": "12d5b23b7c4b05f3dd6df65f7999274b13e53ae83d9e6340175d288d2542dd79",
-        "size": 1236607
+        "path": "web/dist/assets/index-DwXN_3E7.css",
+        "sha256": "66f0a9f4b2ab59a398daf83b790efe0fdae01dd05d4de2ec46f5cd7112d87612",
+        "size": 675980
       },
       {
         "path": "web/dist/favicon.svg",
@@ -170,7 +170,7 @@
       },
       {
         "path": "web/dist/index.html",
-        "sha256": "91474b69ce70852d99e9d9473624511bead2bd52903d0c32e6edc73ef9d52f1f",
+        "sha256": "5fe4d8edd75f8746ef5bd7ba1acfe69d5e8d5d12526b6890938cdfff95850025",
         "size": 497
       },
       {
@@ -186,14 +186,14 @@
     ],
     "key_id": "key-2026-12",
     "min_from_version": null,
-    "notes_ar": "تحديث تجريبي أول: شاشة بيع أوضح على الشاشات الضيقة، السلة تملأ الشاشة وتظهر أصناف أكثر، مع إصلاحات صغيرة في العرض. قبل التثبيت تأكد أنه لا بيع جارٍ، وستُؤخذ نسخة احتياطية تلقائيًا. لأي ملاحظة تواصل مع الدعم الفني.",
+    "notes_ar": "تحديث تجريبي: رسالة أوضح عند فحص التحديث على قناة لا إصدار منشورًا عليها بعد، ومحاذاة صف اختيار القناة وزر الفحص في الإعدادات. قبل التثبيت تأكد أنه لا بيع جارٍ، وستُؤخذ نسخة احتياطية تلقائيًا. لأي ملاحظة تواصل مع الدعم الفني.",
     "package": {
-      "file": "stocklens-2026-12-26.1.zip",
-      "sha256": "c28e99ed86ad764c29de86100e02c8644c4e0d012dd725f470cd02d6844596ec",
-      "size": 1373217
+      "file": "stocklens-2026-12-26.2.zip",
+      "sha256": "7750a43272cff8e6e718b74616a58aa918d29837bc5f613f79966227bd7058da",
+      "size": 1373451
     },
     "released_on": "2026-12-26",
     "type": "stocklens_update",
-    "version": "2026-12-26.1"
+    "version": "2026-12-26.2"
   }
 }
