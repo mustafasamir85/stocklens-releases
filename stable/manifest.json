@@ -1,12 +1,12 @@
 {
-  "signature": "oIV9e4AcNAw3TEYvmTvTLoubI72rfAdmzaH8mLsA5bsVx0GqFqzTJvYRZLI/ljK5lXy5ma9tMYZHoloJZoziBQ==",
+  "signature": "R1KB3/ZtjmpPOKSU41Xm+VcjBtaQuPIus5Qs3XEndPWff5Vs4AX4S9r85kKapaUTJGkpdV+370woQxHPP9B1Aw==",
   "update": {
     "channel": "stable",
     "files": [
       {
         "path": "CLIENT_INSTALL_AR.md",
-        "sha256": "98f4a90bc3babd4e8efca4cbeace9eec9aeb2344ee5c6d495dda2eb9673d690b",
-        "size": 18155
+        "sha256": "514bdb1094957f91cb0b4b5030c540177ee8f4fc90074cf3faf9aca59ff9e2e0",
+        "size": 18598
       },
       {
         "path": "OPENING_IMPORT_AR.md",
@@ -14,9 +14,19 @@
         "size": 3324
       },
       {
+        "path": "catalog_client.py",
+        "sha256": "affa8df1a12d3371e3ce6372147fa3ec80113a792d12556bc81f97236a19e47f",
+        "size": 17370
+      },
+      {
+        "path": "catalog_package.py",
+        "sha256": "660e153a176e1cf4ec68423d225546e6643ac18e0aabdb4d29cf5cbcc9e69e58",
+        "size": 7804
+      },
+      {
         "path": "data_paths.py",
-        "sha256": "ee6f35be4436bd5c962c8f2b6ccc781921e89687019cfa7ac4ccb8855f9bf54d",
-        "size": 7258
+        "sha256": "64b579067315fd0679c08202527dc1c91f75c46edf5bcda8abee8b74fd8148a5",
+        "size": 7500
       },
       {
         "path": "evidence_resolver.py",
@@ -35,8 +45,8 @@
       },
       {
         "path": "invoice_extract.py",
-        "sha256": "d4c1460731968f4433f080c84ee83782b4a7a4d664ada4754ea34fedc48d7dfa",
-        "size": 831023
+        "sha256": "de24609adb68b61f7ff3f9536611ecf309b2acfbcf5787d5532fb68c9ccab0cb",
+        "size": 844305
       },
       {
         "path": "invoice_parse.py",
@@ -75,18 +85,18 @@
       },
       {
         "path": "pharmacy_license.py",
-        "sha256": "177cec8bb721b98362b45ef85140c094caa554ba060d039af6a81c046ac7a6d7",
-        "size": 36473
+        "sha256": "33b04be53f0a7e77e5bff66205983cc646da0032ef18623918e048e0683c49fc",
+        "size": 37956
       },
       {
         "path": "pos_auth.py",
-        "sha256": "5acbb124e57b0a42279d176061174a89335c643be4e1324bf37e3a235cc4231d",
-        "size": 58620
+        "sha256": "8972265768cac47335608d2e68a3f172d5d59b211261b02a3c2c8adcc108cbf8",
+        "size": 62938
       },
       {
         "path": "pos_core.py",
-        "sha256": "1c37affca5175d1292b99fdf722580bd74a148df61eef326674261d06be5aa2e",
-        "size": 115025
+        "sha256": "fca1a7df0764a62f85f138edca975707550c33ccabd9e75b53fd287beb276f4b",
+        "size": 118513
       },
       {
         "path": "pos_live.py",
@@ -95,13 +105,13 @@
       },
       {
         "path": "pos_print.py",
-        "sha256": "f7134ada15c912a2f27dbe88796db6b144ba7464088a2f9ee05817eb124bc512",
-        "size": 68559
+        "sha256": "e14b16743345ab0962a7503dc3c57d63755d56c08e62d530ecbce996f0f9a8d0",
+        "size": 68809
       },
       {
         "path": "pos_server.py",
-        "sha256": "55e7978f31b0409f663920a987c99de7b1e1456902469bc9efde9a10face65b4",
-        "size": 927545
+        "sha256": "47547c50c25933f47523e743b5b2f717b15aaddbb36ad7da7d3a096f021cd34c",
+        "size": 946685
       },
       {
         "path": "qrgen.py",
@@ -144,14 +154,14 @@
         "size": 22082
       },
       {
-        "path": "web/dist/assets/index-Cjxm1nXS.js",
-        "sha256": "5723219716588efea86ebf53e5f5309bf513012927c406dfd457ea7dae7ffb39",
-        "size": 1236649
+        "path": "web/dist/assets/index-C-iV5mZ7.js",
+        "sha256": "c75069c6b38d217aa40c28d805c9b61876b9d251e126dea2fb72c8ed19bdbb83",
+        "size": 1249691
       },
       {
-        "path": "web/dist/assets/index-DwXN_3E7.css",
-        "sha256": "66f0a9f4b2ab59a398daf83b790efe0fdae01dd05d4de2ec46f5cd7112d87612",
-        "size": 675980
+        "path": "web/dist/assets/index-CpguMRT9.css",
+        "sha256": "556b6397e2fcba4b5d823dc904ca63cba37f51d4c86fc894e75b8d089349a012",
+        "size": 678571
       },
       {
         "path": "web/dist/favicon.svg",
@@ -170,7 +180,7 @@
       },
       {
         "path": "web/dist/index.html",
-        "sha256": "5fe4d8edd75f8746ef5bd7ba1acfe69d5e8d5d12526b6890938cdfff95850025",
+        "sha256": "a4b39f1f5b61b1b6db1abc1be36260723fb6a3f4a88f8e9bd4dd5cf40a4446a1",
         "size": 497
       },
       {
@@ -186,14 +196,14 @@
     ],
     "key_id": "key-2026-12",
     "min_from_version": null,
-    "notes_ar": "إصدار مستقر من StockLens: تحسينات في شاشة البيع على الشاشات الضيقة، ورسائل أوضح عند فحص التحديث، ومحاذاة صف اختيار القناة وزر الفحص في الإعدادات. قبل التثبيت تأكد أنه لا بيع جارٍ، وستُؤخذ نسخة احتياطية تلقائيًا قبل التحديث. لأي ملاحظة تواصل مع الدعم الفني.",
+    "notes_ar": "إصدار مستقر من StockLens: تسليمات هواتف البائعين للكاشير، باركودات متعددة للصنف، وحدات تجزئة أوسع، وجميع الأصناف في بحث البيع. قبل التثبيت تأكد أنه لا بيع جارٍ، وستؤخذ نسخة احتياطية تلقائيًا قبل التحديث. لأي ملاحظة تواصل مع الدعم الفني.",
     "package": {
-      "file": "stocklens-2026-12-26.2.zip",
-      "sha256": "7750a43272cff8e6e718b74616a58aa918d29837bc5f613f79966227bd7058da",
-      "size": 1373451
+      "file": "stocklens-2026-12-27.1.zip",
+      "sha256": "331b7dba8bd66358c2f4d8b51f8506abc2f6d58528c81cf5aad6c35456376bf3",
+      "size": 1393994
     },
-    "released_on": "2026-12-26",
+    "released_on": "2026-12-27",
     "type": "stocklens_update",
-    "version": "2026-12-26.2"
+    "version": "2026-12-27.1"
   }
 }
