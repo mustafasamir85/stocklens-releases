@@ -1,5 +1,5 @@
 {
-  "signature": "R1KB3/ZtjmpPOKSU41Xm+VcjBtaQuPIus5Qs3XEndPWff5Vs4AX4S9r85kKapaUTJGkpdV+370woQxHPP9B1Aw==",
+  "signature": "gYyQ6jbmUW4EQgRUG0QsM/Wuv09v82qPGYyFIRmKwkbVGGGqKwecapJsKqnVTLgeGRxivpqAZgYd4QCarMimBA==",
   "update": {
     "channel": "stable",
     "files": [
@@ -14,6 +14,11 @@
         "size": 3324
       },
       {
+        "path": "REMOTE_ACCESS_AR.md",
+        "sha256": "574accf66d3021d271005d07c79f66c17cc316c9275653c03c114665d0a0532d",
+        "size": 4961
+      },
+      {
         "path": "catalog_client.py",
         "sha256": "affa8df1a12d3371e3ce6372147fa3ec80113a792d12556bc81f97236a19e47f",
         "size": 17370
@@ -22,6 +27,11 @@
         "path": "catalog_package.py",
         "sha256": "660e153a176e1cf4ec68423d225546e6643ac18e0aabdb4d29cf5cbcc9e69e58",
         "size": 7804
+      },
+      {
+        "path": "cheque_words.py",
+        "sha256": "db8cdefee4516b1de0744f31d83623c0f8d40750e09b2895fd1622e14cb591af",
+        "size": 3976
       },
       {
         "path": "data_paths.py",
@@ -60,8 +70,8 @@
       },
       {
         "path": "jofotara.py",
-        "sha256": "dacfa2a1febb7855658c3a2723772a5ac427f18190a8495b0693b40a0e83ef62",
-        "size": 50057
+        "sha256": "debe1ae7d0ced76eed5d541635b727cffab35ff7676e3f555519cd675dd81742",
+        "size": 53567
       },
       {
         "path": "license_activation.py",
@@ -90,13 +100,13 @@
       },
       {
         "path": "pos_auth.py",
-        "sha256": "8972265768cac47335608d2e68a3f172d5d59b211261b02a3c2c8adcc108cbf8",
-        "size": 62938
+        "sha256": "ddf4f5b31f8e1c46829356b92a7df08523e74c0ede6be38ecba19b81b43cb0d8",
+        "size": 101210
       },
       {
         "path": "pos_core.py",
-        "sha256": "fca1a7df0764a62f85f138edca975707550c33ccabd9e75b53fd287beb276f4b",
-        "size": 118513
+        "sha256": "7ee54ccb7ddf2c44de307f86c0fcc280fdcaa59271702370fe8be83da50ae4ec",
+        "size": 119412
       },
       {
         "path": "pos_live.py",
@@ -110,8 +120,8 @@
       },
       {
         "path": "pos_server.py",
-        "sha256": "47547c50c25933f47523e743b5b2f717b15aaddbb36ad7da7d3a096f021cd34c",
-        "size": 946685
+        "sha256": "82d69341ef3f75a52f803fd6ecdc616d28e6c1cbadec0c6729f8b483f65fbed5",
+        "size": 970076
       },
       {
         "path": "qrgen.py",
@@ -154,14 +164,14 @@
         "size": 22082
       },
       {
-        "path": "web/dist/assets/index-C-iV5mZ7.js",
-        "sha256": "c75069c6b38d217aa40c28d805c9b61876b9d251e126dea2fb72c8ed19bdbb83",
-        "size": 1249691
+        "path": "web/dist/assets/index-BvXrLK_x.js",
+        "sha256": "43e7e949dd9d95c44fcd2d51b7cb7846a551658880524f48a992234b63ddba6b",
+        "size": 1278231
       },
       {
-        "path": "web/dist/assets/index-CpguMRT9.css",
-        "sha256": "556b6397e2fcba4b5d823dc904ca63cba37f51d4c86fc894e75b8d089349a012",
-        "size": 678571
+        "path": "web/dist/assets/index-DjAX1h1K.css",
+        "sha256": "fda34fd5ee2a8f98b28be39e24cd27337d298885d276c97f49077025b9a4effc",
+        "size": 678776
       },
       {
         "path": "web/dist/favicon.svg",
@@ -180,13 +190,18 @@
       },
       {
         "path": "web/dist/index.html",
-        "sha256": "a4b39f1f5b61b1b6db1abc1be36260723fb6a3f4a88f8e9bd4dd5cf40a4446a1",
+        "sha256": "1b4cb2170b38f1939728145d3d0e9a1b80a2e1107f859ae2176190f123f3fdbe",
         "size": 497
       },
       {
         "path": "web/dist/logo.svg",
         "sha256": "e56ddbe9a28bc4f9d59523f689a5000e98beac9b6d51de20413f09ae4d23d64d",
         "size": 387
+      },
+      {
+        "path": "web/dist/remote.html",
+        "sha256": "ececda51ae7aa9a3518819a792c22211c63c090e350ba28cefa6e7efd108e265",
+        "size": 14931
       },
       {
         "path": "whatsapp_sender.py",
@@ -196,14 +211,14 @@
     ],
     "key_id": "key-2026-12",
     "min_from_version": null,
-    "notes_ar": "إصدار مستقر من StockLens: تسليمات هواتف البائعين للكاشير، باركودات متعددة للصنف، وحدات تجزئة أوسع، وجميع الأصناف في بحث البيع. قبل التثبيت تأكد أنه لا بيع جارٍ، وستؤخذ نسخة احتياطية تلقائيًا قبل التحديث. لأي ملاحظة تواصل مع الدعم الفني.",
+    "notes_ar": "ملاحظات الإصدار هنا. قبل التثبيت تأكد أنه لا بيع جارٍ، وستؤخذ نسخة احتياطية تلقائيًا قبل التحديث. لأي ملاحظة تواصل مع الدعم الفني.",
     "package": {
-      "file": "stocklens-2026-12-27.1.zip",
-      "sha256": "331b7dba8bd66358c2f4d8b51f8506abc2f6d58528c81cf5aad6c35456376bf3",
-      "size": 1393994
+      "file": "stocklens-2026-12-28.1.zip",
+      "sha256": "5d12d86cbf131cd36ba2db98505351c784db4e5498d651d572c803545c201001",
+      "size": 1421950
     },
     "released_on": "2026-12-27",
     "type": "stocklens_update",
-    "version": "2026-12-27.1"
+    "version": "2026-12-28.1"
   }
 }
