@@ -1,5 +1,5 @@
 {
-  "signature": "e+Ck0drmj7wgD+s/7jeCClgVbXXYkXDKLKjsXrksfLfnlzG9L0fj7yrquu27BksV3OuQo0momr9xLaqL0Y6GAA==",
+  "signature": "qEHLdHVaya72aKEhofDKqep2QzHTJv2u/BPaV31Y0k5dcP2GvaSxlyG9DUBfggvznX9Z4KXsnEtj+iBTUfNxCg==",
   "update": {
     "channel": "stable",
     "files": [
@@ -105,7 +105,7 @@
       },
       {
         "path": "pos_core.py",
-        "sha256": "ddbfafc63236ff8942342679adf2b187446978010252442dd81c0f8567b296c9",
+        "sha256": "5ea033dac0d2de5b474dba97e00fdb69405ad5fe6f49f8a298da8f1c50288617",
         "size": 120582
       },
       {
@@ -164,14 +164,14 @@
         "size": 22082
       },
       {
-        "path": "web/dist/assets/index-CUoS7SB7.js",
+        "path": "web/dist/assets/index-B4WVMoxI.js",
         "sha256": "fcd68755b7ecef69544da05b7b2f3b1483dc2b395102714d03109dde9a6d0a6f",
         "size": 1283224
       },
       {
-        "path": "web/dist/assets/index-meuU7uCH.css",
-        "sha256": "0af84cf211fbe4cc39f3393cd07620a4019cf9639bd049562a0ed6b6bbfbbca3",
-        "size": 687662
+        "path": "web/dist/assets/index-U_N5rvU3.css",
+        "sha256": "e432899325288050414ef7c8cb8e1d6f874ed665c2b6f2ddee837fba2face236",
+        "size": 687961
       },
       {
         "path": "web/dist/favicon.svg",
@@ -190,7 +190,7 @@
       },
       {
         "path": "web/dist/index.html",
-        "sha256": "ce2b4de383c74673fffa19c3f73e772a6db49a6ea1aabfe3996dec04aa4faf11",
+        "sha256": "1fb3f17c0a7cc7d85c76f13783119f3fa470c36c1acdf0bb3f44805d1eda445c",
         "size": 497
       },
       {
@@ -213,12 +213,12 @@
     "min_from_version": null,
     "notes_ar": "ملاحظات الإصدار هنا. قبل التثبيت تأكد أنه لا بيع جارٍ، وستؤخذ نسخة احتياطية تلقائيًا قبل التحديث. لأي ملاحظة تواصل مع الدعم الفني.",
     "package": {
-      "file": "stocklens-2026-12-30.1.zip",
-      "sha256": "828995897a03fb69f959f7924409910bd74fe39b392dd7b6ecc22ba9e5c5ca6b",
-      "size": 1426969
+      "file": "stocklens-2026-12-31.1.zip",
+      "sha256": "cc61f5daf7f8a8faef108afb516d054114650d09778d5d27bd2ddfe3d448425a",
+      "size": 1427007
     },
     "released_on": "2026-12-28",
     "type": "stocklens_update",
-    "version": "2026-12-30.1"
+    "version": "2026-12-31.1"
   }
 }
