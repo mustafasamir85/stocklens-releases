@@ -1,5 +1,5 @@
 {
-  "signature": "qEHLdHVaya72aKEhofDKqep2QzHTJv2u/BPaV31Y0k5dcP2GvaSxlyG9DUBfggvznX9Z4KXsnEtj+iBTUfNxCg==",
+  "signature": "JFOcpTltorH3oVzrmwGuvPBN/cK1JT8a6ug6h9KDXuSy+hhjqltm8aBt1xCpbWgphgjirOIRP1xdD7G11P9CAw==",
   "update": {
     "channel": "stable",
     "files": [
@@ -100,13 +100,13 @@
       },
       {
         "path": "pos_auth.py",
-        "sha256": "ddf4f5b31f8e1c46829356b92a7df08523e74c0ede6be38ecba19b81b43cb0d8",
-        "size": 101210
+        "sha256": "502ffadde1b08ec7a1715e294611bee8d6414252555becca54659e41a890dba9",
+        "size": 103611
       },
       {
         "path": "pos_core.py",
-        "sha256": "5ea033dac0d2de5b474dba97e00fdb69405ad5fe6f49f8a298da8f1c50288617",
-        "size": 120582
+        "sha256": "cb9fd6ea850f4c61d3545cb8e0dc4d2952a3276cd054ebd59bd470de5cb13995",
+        "size": 121444
       },
       {
         "path": "pos_live.py",
@@ -120,8 +120,8 @@
       },
       {
         "path": "pos_server.py",
-        "sha256": "983570857cfe93967798dc281fd00980f002a48b70af1859d91fbe55f01fc109",
-        "size": 974901
+        "sha256": "0d1be42a9619c81d794484421f2c9f26c8bc525caf5e9c671c9bd7c068956372",
+        "size": 990473
       },
       {
         "path": "qrgen.py",
@@ -164,9 +164,9 @@
         "size": 22082
       },
       {
-        "path": "web/dist/assets/index-B4WVMoxI.js",
-        "sha256": "fcd68755b7ecef69544da05b7b2f3b1483dc2b395102714d03109dde9a6d0a6f",
-        "size": 1283224
+        "path": "web/dist/assets/index-DOBET5Yz.js",
+        "sha256": "7625aaea26f59afb6c8e3a93324f1a0508481aaf038bd5aef16a9d6374171fcf",
+        "size": 1288713
       },
       {
         "path": "web/dist/assets/index-U_N5rvU3.css",
@@ -190,7 +190,7 @@
       },
       {
         "path": "web/dist/index.html",
-        "sha256": "1fb3f17c0a7cc7d85c76f13783119f3fa470c36c1acdf0bb3f44805d1eda445c",
+        "sha256": "5f10191e053c0f800eea46bd1916416af11d8bce483264591674fbe1d1c7e188",
         "size": 497
       },
       {
@@ -213,12 +213,12 @@
     "min_from_version": null,
     "notes_ar": "ملاحظات الإصدار هنا. قبل التثبيت تأكد أنه لا بيع جارٍ، وستؤخذ نسخة احتياطية تلقائيًا قبل التحديث. لأي ملاحظة تواصل مع الدعم الفني.",
     "package": {
-      "file": "stocklens-2026-12-31.1.zip",
-      "sha256": "cc61f5daf7f8a8faef108afb516d054114650d09778d5d27bd2ddfe3d448425a",
-      "size": 1427007
+      "file": "stocklens-2026-12-32.1.zip",
+      "sha256": "ba1db86c527467a123e95ffc52469739f95096f56c09d6bc966dd019f4fe83a0",
+      "size": 1432821
     },
     "released_on": "2026-12-28",
     "type": "stocklens_update",
-    "version": "2026-12-31.1"
+    "version": "2026-12-32.1"
   }
 }
