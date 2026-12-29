@@ -1,5 +1,5 @@
 {
-  "signature": "l4SX5h98pOqqe7TC1w2j3NB1qEBkMFm+25DfK15dT7DzT6nf7/y+8j0ZHVNgxZYkD8BR29HkOYTVeNvoTTxXCQ==",
+  "signature": "kY61A/4rkOE4oGxYknpoRHOyzdO5INA3SPYKhnTh+8KSJamH8JPqxvq8SF0FVvo8M5Xj03ePKOLAYZpN6ZQeAA==",
   "update": {
     "channel": "stable",
     "files": [
@@ -25,8 +25,8 @@
       },
       {
         "path": "catalog_client.py",
-        "sha256": "ae56a88fa96dc1ddc8e2fb7ed97bfb6177129e845764050987030e48ff6a08ea",
-        "size": 18342
+        "sha256": "3acb11fd2ddf1fdf84ddd2a972ae15f4a07374fe5580febdb2ac5aa49d61b3f7",
+        "size": 20190
       },
       {
         "path": "catalog_package.py",
@@ -40,8 +40,8 @@
       },
       {
         "path": "data_paths.py",
-        "sha256": "f9e114f3836eb2630df046413aa573ce0e2203e41cbecefc342332a0453acf96",
-        "size": 7852
+        "sha256": "7d2ebe2c9bc445dd5211252d750abde972d6fd4274c5f5446377328e1b5ef70a",
+        "size": 7951
       },
       {
         "path": "database_recovery.py",
@@ -50,8 +50,8 @@
       },
       {
         "path": "encrypted_database.py",
-        "sha256": "b369467678821d4f1a86727ceb147b308eba50653cb3b8d86d306027ffcb8c57",
-        "size": 30187
+        "sha256": "71b6ba264170ccdaeea2ab5223d5f6928892d5c0d616f21ccbc9f08b24aeda3b",
+        "size": 32526
       },
       {
         "path": "evidence_resolver.py",
@@ -115,13 +115,13 @@
       },
       {
         "path": "pos_auth.py",
-        "sha256": "3cd284d8099ac2e1cea41127c46e0036a1ac2933088e8406e2c65b9bced39d86",
-        "size": 104765
+        "sha256": "c4373edd8832f8cf35ab9449132573f5daf4a6882f41f727e6eb8a001f02d838",
+        "size": 108720
       },
       {
         "path": "pos_core.py",
-        "sha256": "bace9d515437367a5771ed002c76b6d01b635f3ad3f666ac7a85eafc7edf05e3",
-        "size": 122432
+        "sha256": "4f9eda2ec52dcab5774f3370c1110c4b262c39c0613fe422b5d45c3c7b5c8ce6",
+        "size": 125332
       },
       {
         "path": "pos_live.py",
@@ -135,8 +135,8 @@
       },
       {
         "path": "pos_server.py",
-        "sha256": "879c69e4eca30a0a19fa3875872cfec011df02e04b1a6fe17537f7b81aa12e3d",
-        "size": 998125
+        "sha256": "15fbb28942da2b7b1eca8a5203c8434c9d9b298ad1a685a343a638083c6afb88",
+        "size": 1004070
       },
       {
         "path": "qrgen.py",
@@ -179,14 +179,14 @@
         "size": 21608
       },
       {
-        "path": "web/dist/assets/index-CGs1eveE.js",
-        "sha256": "5e5d6340074f2fddfea279ca17ead51b152ea0a3efc7cb900619dc80d938c42e",
-        "size": 1289066
+        "path": "web/dist/assets/index-C0GNI_jF.js",
+        "sha256": "db8e4f1a55ad9508e2717eca5dc976c36c5015999268444aab18d2cbe7a66bd2",
+        "size": 1289385
       },
       {
-        "path": "web/dist/assets/index-DI57zljk.css",
-        "sha256": "0bbf69ce5ce3c314aa57b80ed02c26cb71c666dfceeb29f1f599fb16320d91a8",
-        "size": 688092
+        "path": "web/dist/assets/index-Dk0siC5N.css",
+        "sha256": "0d095f71d729ec978d7a45793f740097cfed70a628ef3b1a23df544fb5b7dbc9",
+        "size": 692233
       },
       {
         "path": "web/dist/favicon.svg",
@@ -205,7 +205,7 @@
       },
       {
         "path": "web/dist/index.html",
-        "sha256": "4a7f388e28c5bd29844286cfc0fdc2819643d1c7e91f8e7f91a764f234e9d86a",
+        "sha256": "1e5e97b6b70ebc196a64a96fbe0b6c2782880dc09b67e5e2799d075d3dec2ef6",
         "size": 497
       },
       {
@@ -228,12 +228,12 @@
     "min_from_version": null,
     "notes_ar": "ملاحظات الإصدار هنا. قبل التثبيت تأكد أنه لا بيع جارٍ، وستؤخذ نسخة احتياطية تلقائيًا قبل التحديث. لأي ملاحظة تواصل مع الدعم الفني.",
     "package": {
-      "file": "stocklens-2026-12-35.1.zip",
-      "sha256": "4e88addc56dab2d5208fff0711d61ffaf3a54afa903d8ef9bf6c89027c6fac11",
-      "size": 1453179
+      "file": "stocklens-2026-12-36.1.zip",
+      "sha256": "177fe8edcb8041626cdd807feffe552fbe57ad54158d314c95479034b1e4f23a",
+      "size": 1458056
     },
     "released_on": "2026-12-29",
     "type": "stocklens_update",
-    "version": "2026-12-35.1"
+    "version": "2026-12-36.1"
   }
 }
