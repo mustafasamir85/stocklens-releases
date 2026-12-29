@@ -1,5 +1,5 @@
 {
-  "signature": "5ep60d4IucHAU4U9gsSJtc7Lu0V7+zJ4ngkR/3HWWWHbNsmS2mJPItJvnRYFXmZfRzmJ8N1yaPmoDJ/S6+DqAA==",
+  "signature": "l4SX5h98pOqqe7TC1w2j3NB1qEBkMFm+25DfK15dT7DzT6nf7/y+8j0ZHVNgxZYkD8BR29HkOYTVeNvoTTxXCQ==",
   "update": {
     "channel": "stable",
     "files": [
@@ -120,7 +120,7 @@
       },
       {
         "path": "pos_core.py",
-        "sha256": "b9ea5c3bd45b91cb76021ed8c2e11bb1f9ef6d958df7c2e322889f985a566303",
+        "sha256": "bace9d515437367a5771ed002c76b6d01b635f3ad3f666ac7a85eafc7edf05e3",
         "size": 122432
       },
       {
@@ -135,8 +135,8 @@
       },
       {
         "path": "pos_server.py",
-        "sha256": "565408a31f12b9c8c8720ccc8b5d31ba2079681d8697bd64a7aad235a89bef79",
-        "size": 997822
+        "sha256": "879c69e4eca30a0a19fa3875872cfec011df02e04b1a6fe17537f7b81aa12e3d",
+        "size": 998125
       },
       {
         "path": "qrgen.py",
@@ -228,12 +228,12 @@
     "min_from_version": null,
     "notes_ar": "ملاحظات الإصدار هنا. قبل التثبيت تأكد أنه لا بيع جارٍ، وستؤخذ نسخة احتياطية تلقائيًا قبل التحديث. لأي ملاحظة تواصل مع الدعم الفني.",
     "package": {
-      "file": "stocklens-2026-12-34.1.zip",
-      "sha256": "45e8b92f3dcb5d7a9193a5d5977cd94b0da846cc3c67dced0d8ee095aad4a26b",
-      "size": 1453044
+      "file": "stocklens-2026-12-35.1.zip",
+      "sha256": "4e88addc56dab2d5208fff0711d61ffaf3a54afa903d8ef9bf6c89027c6fac11",
+      "size": 1453179
     },
     "released_on": "2026-12-29",
     "type": "stocklens_update",
-    "version": "2026-12-34.1"
+    "version": "2026-12-35.1"
   }
 }
