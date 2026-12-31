@@ -1,5 +1,5 @@
 {
-  "signature": "4yQRi4jrrm4gibFi3pK02Y98Udidok1/5xsT3uKeNzpBJmG86F+EQZWJdrVvTLJMqbQZ2TUqGQ/1FXj2IFpLAQ==",
+  "signature": "gw33HHzkGEwRdyr42puTdjwqmbYrPg9SNS9WsEeKyHs9mmHcDh1wAKZ1Wvb9CKAbusfwPTU30YY4JdrRaBtjBA==",
   "update": {
     "channel": "stable",
     "files": [
@@ -228,12 +228,12 @@
     "min_from_version": null,
     "notes_ar": "تصميم موحد جديد لكل الشاشات، شريط حالة سفلي، بحث الصنف آخر صف في البيع والمشتريات، عمود بونص في المشتريات، إدارة أكواد الصنف، قوائم بالكليك اليمين، وإصلاحات واجهات مختفية",
     "package": {
-      "file": "stocklens-2026-12-40.1.zip",
+      "file": "stocklens-2026-12-41.1.zip",
       "sha256": "79eb33ba2745e916c557d661e0280e4c25ad45d8af82be0d26c522eba98b47ca",
       "size": 1516704
     },
     "released_on": "2026-12-31",
     "type": "stocklens_update",
-    "version": "2026-12-40.1"
+    "version": "2026-12-41.1"
   }
 }
