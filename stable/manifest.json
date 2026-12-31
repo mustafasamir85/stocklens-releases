@@ -1,5 +1,5 @@
 {
-  "signature": "YWmwSKkUFUSk3EpOZL5xmOLcUY0wK4+g1/8L+emR1VwgXrcSuIRwJ5KH6K2DLDuHckTq3OroOVDmDVCgcQ+JDg==",
+  "signature": "K1nSDP1Lz8XG/Ysfht2asm4Dgom75ufbw8MIjAGTrSIbSgAH1pcuHQU7cdDg6YzpKRdDUR1xdfXX7HeXCZldAQ==",
   "update": {
     "channel": "stable",
     "files": [
@@ -120,13 +120,13 @@
       },
       {
         "path": "pos_auth.py",
-        "sha256": "614070e5c77b4b497aabfad54f1923eb4754684a708a4f052b04a145b0225723",
-        "size": 108796
+        "sha256": "0e156566e85d044fffcca865285d3e723464569b4183eda65a950c132d017fbf",
+        "size": 108816
       },
       {
         "path": "pos_core.py",
-        "sha256": "6de01ba4ab33d94c9811d97f27bca1c50a7d3101db772801a712f6229c7b3d4a",
-        "size": 130286
+        "sha256": "4aff33b615e0145e86982d1c39e01b8c4eaec1dc3f4609bd1bfc685fd02b5006",
+        "size": 131899
       },
       {
         "path": "pos_live.py",
@@ -135,13 +135,13 @@
       },
       {
         "path": "pos_print.py",
-        "sha256": "a9ea7d80d56f68fd2a520e6a1e80e298d7f960eec3c6eb1da2cc2fba4afa8940",
-        "size": 77574
+        "sha256": "6dd9134485bf5702485b36f4b27cbe5b32a0fa47d8e796a73e6bb08f21bdb6a4",
+        "size": 81137
       },
       {
         "path": "pos_server.py",
-        "sha256": "b9e694c2df6c59ef7143ce22462d377d827dc0e48f7a8fd0557fe7cb8c458ade",
-        "size": 1035955
+        "sha256": "4aa7cb05d0d9a15a00cd519799613f368f4e8d58fc5a9e2706fa9c3c95ff874f",
+        "size": 1039013
       },
       {
         "path": "qrgen.py",
@@ -184,9 +184,19 @@
         "size": 30678
       },
       {
+        "path": "web/dist/assets/index-7ZYURU0U.js",
+        "sha256": "2065a1d58d46365ae78903ce6d206f844f23191d76580974692787ccf88a2292",
+        "size": 1424681
+      },
+      {
         "path": "web/dist/assets/index-B35n9Lfa.js",
         "sha256": "cfb5482d97062c60174957ddd8a7d7ec5f8ac46758e25c5ade17c311d81436cf",
         "size": 1384840
+      },
+      {
+        "path": "web/dist/assets/index-BY-_noAJ.js",
+        "sha256": "8a62e568c11351e4ae0bebe09eeba69e77fae77459277fc73aa9ad6656dc6172",
+        "size": 1424402
       },
       {
         "path": "web/dist/assets/index-Bvr5SlSg.css",
@@ -194,14 +204,59 @@
         "size": 860951
       },
       {
+        "path": "web/dist/assets/index-BwYnZsCI.css",
+        "sha256": "f9c1a5a3829dfe7f397e0294980ae1332412be1ec84f658c9e18792e1814d1b5",
+        "size": 864691
+      },
+      {
         "path": "web/dist/assets/index-CJgRrse_.css",
         "sha256": "d71d442db974ec4786350448a54cfd0b085946dbf225f32a45cd6b4873f3c8ba",
         "size": 831652
       },
       {
+        "path": "web/dist/assets/index-CNwUARbB.js",
+        "sha256": "0e6b93e3066e27510a4210f3474c1c1e499db41faeb23128d8b9f20b657c818a",
+        "size": 1425789
+      },
+      {
+        "path": "web/dist/assets/index-CyGnRCiz.css",
+        "sha256": "d6c9c42b23c78f22e599360bc79880f1115b34c74fd411fac7f16d94d21dadcb",
+        "size": 864925
+      },
+      {
+        "path": "web/dist/assets/index-D2C7tBV8.js",
+        "sha256": "b5b236313de127774c6a39ec916e79e0bf084ac6b2534b537b0f785ab724e5e5",
+        "size": 1424934
+      },
+      {
+        "path": "web/dist/assets/index-D6MjaNDn.css",
+        "sha256": "4206affce1264a679a9e533a4781f20f1b43f0cecb0faabb8e00aad4c4571c78",
+        "size": 862156
+      },
+      {
         "path": "web/dist/assets/index-D71LdrW0.js",
         "sha256": "0af15cdc0591de71ccb02e85845605bcbc268e3c9454907800bce91e350f0186",
         "size": 1416433
+      },
+      {
+        "path": "web/dist/assets/index-DQAKudge.css",
+        "sha256": "d2e975a055ed747390c2ca6e8b76ba41ad13136243b002673509019b6b04a2db",
+        "size": 862451
+      },
+      {
+        "path": "web/dist/assets/index-HhBqscvQ.js",
+        "sha256": "2037bc0cec9e7ac79967c2453357fd93e011a5bd9ca1c0db0ba06cc81a4ae855",
+        "size": 1426105
+      },
+      {
+        "path": "web/dist/assets/index-Np5zXS3W.js",
+        "sha256": "6c19d83f454516c7afeef6f6b005c4282baa1bf55b95cb3cf9b55151fe4249f3",
+        "size": 1425468
+      },
+      {
+        "path": "web/dist/assets/index-jrmYI3rg.js",
+        "sha256": "ae1e920a3f4982c208f91066df25617f4da119841b8ba8d0175335f2c979f42f",
+        "size": 1424990
       },
       {
         "path": "web/dist/favicon.svg",
@@ -220,7 +275,7 @@
       },
       {
         "path": "web/dist/index.html",
-        "sha256": "e29773efbc8ee881c30aba223ba2a385c605e770fe988e6736ddfb81752eaccf",
+        "sha256": "6b602fb6bfdea75a1c662837e47fe0d9bae5f1d30f787261d7d8e665c06ae349",
         "size": 497
       },
       {
@@ -243,12 +298,12 @@
     "min_from_version": null,
     "notes_ar": "تصميم موحد جديد لكل الشاشات، شريط حالة سفلي، بحث الصنف آخر صف في البيع والمشتريات، عمود بونص في المشتريات، إدارة أكواد الصنف، قوائم بالكليك اليمين، وإصلاحات واجهات مختفية",
     "package": {
-      "file": "stocklens-2026-12-41.4.zip",
-      "sha256": "979a9a18d2ad00546b39cd6e1ebce0dd7c1c47c01242739e777f33c6b6ad5b80",
-      "size": 2188995
+      "file": "stocklens-2026-12-41.8.zip",
+      "sha256": "85ce906a41d1d7c4ae05ac58cac33a4afda60aa70fb82836be7d9d23a38fbd92",
+      "size": 5851855
     },
     "released_on": "2026-12-31",
     "type": "stocklens_update",
-    "version": "2026-12-41.4"
+    "version": "2026-12-41.8"
   }
 }
