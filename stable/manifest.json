@@ -1,5 +1,5 @@
 {
-  "signature": "gw33HHzkGEwRdyr42puTdjwqmbYrPg9SNS9WsEeKyHs9mmHcDh1wAKZ1Wvb9CKAbusfwPTU30YY4JdrRaBtjBA==",
+  "signature": "mbk7szo2yckOYWTOyvWKp8E1Q99CLQjNkdVkwlrpzKIXP/OP+zN7pOCYq2OUbk1XB6jwj6hMifGAqeGDgnPCCg==",
   "update": {
     "channel": "stable",
     "files": [
@@ -120,7 +120,7 @@
       },
       {
         "path": "pos_core.py",
-        "sha256": "a0604c4c7aa788156be2bacda9a19fd69249cef071d88e646226a56e708d0a19",
+        "sha256": "1f894c314c1ad303caba2fa4bc5a35150dd2a52d2da415348d3ed3424d4aed85",
         "size": 128148
       },
       {
@@ -229,7 +229,7 @@
     "notes_ar": "تصميم موحد جديد لكل الشاشات، شريط حالة سفلي، بحث الصنف آخر صف في البيع والمشتريات، عمود بونص في المشتريات، إدارة أكواد الصنف، قوائم بالكليك اليمين، وإصلاحات واجهات مختفية",
     "package": {
       "file": "stocklens-2026-12-41.1.zip",
-      "sha256": "79eb33ba2745e916c557d661e0280e4c25ad45d8af82be0d26c522eba98b47ca",
+      "sha256": "27d7d4cd81081f597f568f47a281739a709b17b32e6306908e23130c6985039a",
       "size": 1516704
     },
     "released_on": "2026-12-31",
