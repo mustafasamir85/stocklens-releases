@@ -1,5 +1,5 @@
 {
-  "signature": "W39NBRoY5V1gaIvM7LwQcWIv0FURvwz4HBc+N5nVZmCk6kA/I8X99COMEWXWthiaWFA1dd7Y1LFxU5cItKRpDw==",
+  "signature": "YWmwSKkUFUSk3EpOZL5xmOLcUY0wK4+g1/8L+emR1VwgXrcSuIRwJ5KH6K2DLDuHckTq3OroOVDmDVCgcQ+JDg==",
   "update": {
     "channel": "stable",
     "files": [
@@ -37,6 +37,11 @@
         "path": "cheque_words.py",
         "sha256": "db8cdefee4516b1de0744f31d83623c0f8d40750e09b2895fd1622e14cb591af",
         "size": 3976
+      },
+      {
+        "path": "daily_stocktake.py",
+        "sha256": "ed0bff3e6f06730790b65cdf14aa4e03fec75e1c4d7572dcd69089ce3474ff74",
+        "size": 19523
       },
       {
         "path": "data_paths.py",
@@ -120,7 +125,7 @@
       },
       {
         "path": "pos_core.py",
-        "sha256": "b8247c00f65f6e214eeb60b8e7405e6844888424747ca5e717da03d0a425698f",
+        "sha256": "6de01ba4ab33d94c9811d97f27bca1c50a7d3101db772801a712f6229c7b3d4a",
         "size": 130286
       },
       {
@@ -238,12 +243,12 @@
     "min_from_version": null,
     "notes_ar": "تصميم موحد جديد لكل الشاشات، شريط حالة سفلي، بحث الصنف آخر صف في البيع والمشتريات، عمود بونص في المشتريات، إدارة أكواد الصنف، قوائم بالكليك اليمين، وإصلاحات واجهات مختفية",
     "package": {
-      "file": "stocklens-2026-12-41.3.zip",
-      "sha256": "fcf0eff0867fc8ee6c815ee9368c64f1fc557d6eb975d39de92ed3b7e93eabb4",
-      "size": 2183597
+      "file": "stocklens-2026-12-41.4.zip",
+      "sha256": "979a9a18d2ad00546b39cd6e1ebce0dd7c1c47c01242739e777f33c6b6ad5b80",
+      "size": 2188995
     },
     "released_on": "2026-12-31",
     "type": "stocklens_update",
-    "version": "2026-12-41.3"
+    "version": "2026-12-41.4"
   }
 }
