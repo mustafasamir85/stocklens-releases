@@ -1,5 +1,5 @@
 {
-  "signature": "wKi/QXw3y+XUTA+4pH8YSQsGgz0ctNAKO3o5QAzJwDmdBdQoTu6Ii/i/EVPwgABlxCXkBgCNsT+ueKBmq2teBw==",
+  "signature": "D2QWph55gUV0Rrncu169pNofXBiPp9YtW6rrztg2Z1EYevWEei7+E3pp/6iqd2W9SOB/TcW6xhd6YgktgaPgBg==",
   "update": {
     "channel": "stable",
     "files": [
@@ -94,6 +94,11 @@
         "size": 54496
       },
       {
+        "path": "launcher.pyw",
+        "sha256": "349dde7515a6203fa3c9bb46e628e262d414ba8f4c6dee8de31edb7eda746a54",
+        "size": 11433
+      },
+      {
         "path": "license_activation.py",
         "sha256": "5920caf9e88096829cb4bf42900cad55e2ee7f7b74076f40fcfad3fb600009f8",
         "size": 5161
@@ -125,7 +130,7 @@
       },
       {
         "path": "pos_core.py",
-        "sha256": "5816b59bfc7a18370ceb0e98e6bf586ae3a6c746a5a52f5d3a9e417cfd68f8f5",
+        "sha256": "5f45b833a431f0171603aa372f4eed9c355bd8924b7b6d1974b3760a0c07305b",
         "size": 140065
       },
       {
@@ -140,8 +145,8 @@
       },
       {
         "path": "pos_server.py",
-        "sha256": "6d9928bfbd40faabac8479ccde9325d6f9d7191b32832b313769ea14c5e6e41c",
-        "size": 1088482
+        "sha256": "3a5da7bb080e520e4fae7d83b1580cc6b3077d331d1ac20bf1386c3599749313",
+        "size": 1093290
       },
       {
         "path": "qrgen.py",
@@ -182,6 +187,11 @@
         "path": "updater.py",
         "sha256": "5edc86af0d33ba6ee9bc5ea5d141cfc0e649611991614547c1d6a94cdc633826",
         "size": 30678
+      },
+      {
+        "path": "web/dist/assets/index--cANTi1E.css",
+        "sha256": "2b2b8b31a7f837b134fcd01bbe32e351cc4ccafdece45343ddd5459242182021",
+        "size": 879190
       },
       {
         "path": "web/dist/assets/index-7ZYURU0U.js",
@@ -297,6 +307,11 @@
         "path": "web/dist/assets/index-D6MjaNDn.css",
         "sha256": "4206affce1264a679a9e533a4781f20f1b43f0cecb0faabb8e00aad4c4571c78",
         "size": 862156
+      },
+      {
+        "path": "web/dist/assets/index-D6pabqng.js",
+        "sha256": "575895b9669bd8508d50e3b2ab771ee88d709f0eea3649ea6b25db6caf98ffb0",
+        "size": 1480485
       },
       {
         "path": "web/dist/assets/index-D71LdrW0.js",
@@ -415,7 +430,7 @@
       },
       {
         "path": "web/dist/index.html",
-        "sha256": "f74e3a392bda83645f10adc386ce6213b24307a82cdd78fac65d02917cc0a231",
+        "sha256": "af37f19d8635c8ca63ab33cce4f56d0f60223ff28dc2992bd1ab2cdabee6c678",
         "size": 497
       },
       {
@@ -438,12 +453,12 @@
     "min_from_version": null,
     "notes_ar": "تصميم موحد جديد لكل الشاشات، شريط حالة سفلي، بحث الصنف آخر صف في البيع والمشتريات، عمود بونص في المشتريات، إدارة أكواد الصنف، قوائم بالكليك اليمين، وإصلاحات واجهات مختفية",
     "package": {
-      "file": "stocklens-2026-12-41.24.zip",
-      "sha256": "c630ef4ea1be0fe56ca1ecbf506dd8323f3b532dfeeb77c7a695d7f8fd5fb2b4",
-      "size": 15296660
+      "file": "stocklens-2026-12-41.25.zip",
+      "sha256": "187d120ec2f3f2d2ed746fef993e8330b74ec4cb38a3049b2e854e23dc4dc982",
+      "size": 15985986
     },
     "released_on": "2027-01-02",
     "type": "stocklens_update",
-    "version": "2026-12-41.24"
+    "version": "2026-12-41.25"
   }
 }
