@@ -1,5 +1,5 @@
 {
-  "signature": "D2QWph55gUV0Rrncu169pNofXBiPp9YtW6rrztg2Z1EYevWEei7+E3pp/6iqd2W9SOB/TcW6xhd6YgktgaPgBg==",
+  "signature": "tO7dbdczODuFd1haswmIFvOBclsCbD2xfpigH993CdIjAUdQ0eTzzOMln4cAGyKvYEuQpok43AUGP6pN1ssXDw==",
   "update": {
     "channel": "stable",
     "files": [
@@ -70,8 +70,8 @@
       },
       {
         "path": "gemini_invoice.py",
-        "sha256": "f2bd5f7253de3393286f4e433f17d958f6be8632a5fda22e50add0b6a475817e",
-        "size": 39620
+        "sha256": "c986448612c68ebebcd0ab4a696dd63a4d42bedbf501876040302c17e8c4ea41",
+        "size": 40321
       },
       {
         "path": "invoice_extract.py",
@@ -120,8 +120,8 @@
       },
       {
         "path": "pharmacy_license.py",
-        "sha256": "33b04be53f0a7e77e5bff66205983cc646da0032ef18623918e048e0683c49fc",
-        "size": 37956
+        "sha256": "055a67ed280684bdb14e4e01cb27fe681002bacf382d990f5e47f013a176aff3",
+        "size": 38677
       },
       {
         "path": "pos_auth.py",
@@ -130,7 +130,7 @@
       },
       {
         "path": "pos_core.py",
-        "sha256": "5f45b833a431f0171603aa372f4eed9c355bd8924b7b6d1974b3760a0c07305b",
+        "sha256": "b708f3241f8536a250071730a3c184fb29571aa021236492c424cc89f100481b",
         "size": 140065
       },
       {
@@ -140,13 +140,13 @@
       },
       {
         "path": "pos_print.py",
-        "sha256": "1a8bc1001f767c2efe1f0ee84f0594a97bcb6bc562ca7e315b529ae921690bdb",
-        "size": 119579
+        "sha256": "b21b84e00078d0403e7c8d2e4198ad804246498c3fdddd295665645027d898ad",
+        "size": 129113
       },
       {
         "path": "pos_server.py",
-        "sha256": "3a5da7bb080e520e4fae7d83b1580cc6b3077d331d1ac20bf1386c3599749313",
-        "size": 1093290
+        "sha256": "03ab436cd5d40f023d35a9151fd21ecf54528f1b4f19252e560a9a73ac80ac60",
+        "size": 1100045
       },
       {
         "path": "qrgen.py",
@@ -199,6 +199,11 @@
         "size": 1424681
       },
       {
+        "path": "web/dist/assets/index-B-_LqjeN.css",
+        "sha256": "39b0be128e97bae12ab2fcdec99fa77415fb7f1875b4eb915b2ba6b7f66d502a",
+        "size": 886008
+      },
+      {
         "path": "web/dist/assets/index-B0yGWiOR.css",
         "sha256": "c83b8ae5284339e10e190c0c5dbf4019f6a7c58fe0bfd8c8322f7cc7ff6bb3a8",
         "size": 877223
@@ -249,6 +254,11 @@
         "size": 1440705
       },
       {
+        "path": "web/dist/assets/index-C1obW2NM.css",
+        "sha256": "b5c2ae5316fc0be6049b7ba7e0e649c7651fdb82d0a9bba184b3942942aaf42e",
+        "size": 882473
+      },
+      {
         "path": "web/dist/assets/index-CF9MRqTS.js",
         "sha256": "16f1b6a7f37f5594592268ef5b0424b1b8a5ccc9736eced15a0dfbd41e63dce1",
         "size": 1448326
@@ -277,6 +287,11 @@
         "path": "web/dist/assets/index-CkQhHPTt.css",
         "sha256": "b3a89420ceb9fa14ba220690ce11a2337e4a641403fabdb51fbd33e3a1983522",
         "size": 865422
+      },
+      {
+        "path": "web/dist/assets/index-CpbyQI_1.js",
+        "sha256": "2a97464aaca32abe5bee772698018a3428bc66161e900799e79de6fb676100f3",
+        "size": 1480057
       },
       {
         "path": "web/dist/assets/index-CsATU0j2.js",
@@ -364,6 +379,11 @@
         "size": 1448271
       },
       {
+        "path": "web/dist/assets/index-DknrT1jc.js",
+        "sha256": "b42b3c8dc69d7ae8a100ebf9dcff14795cd60e3de61c2b4fbc6098f290c57d81",
+        "size": 1484125
+      },
+      {
         "path": "web/dist/assets/index-Dmwa0y33.js",
         "sha256": "446a99f05a655fd0d2d8ccc826fc4377d5448288f9737b8089ef5d0235809e26",
         "size": 1447903
@@ -430,8 +450,8 @@
       },
       {
         "path": "web/dist/index.html",
-        "sha256": "af37f19d8635c8ca63ab33cce4f56d0f60223ff28dc2992bd1ab2cdabee6c678",
-        "size": 497
+        "sha256": "f2d8de8a8ef3beecc50e1a53dd1a7182524572ae357538dd0f1c4c483a5c0749",
+        "size": 479
       },
       {
         "path": "web/dist/logo.svg",
@@ -453,12 +473,12 @@
     "min_from_version": null,
     "notes_ar": "تصميم موحد جديد لكل الشاشات، شريط حالة سفلي، بحث الصنف آخر صف في البيع والمشتريات، عمود بونص في المشتريات، إدارة أكواد الصنف، قوائم بالكليك اليمين، وإصلاحات واجهات مختفية",
     "package": {
-      "file": "stocklens-2026-12-41.25.zip",
-      "sha256": "187d120ec2f3f2d2ed746fef993e8330b74ec4cb38a3049b2e854e23dc4dc982",
-      "size": 15985986
+      "file": "stocklens-2026-12-41.27.zip",
+      "sha256": "bfdbb1c4890601751443f8da5458872a745fb335018d5caac40ee3a11c29d9c8",
+      "size": 17362050
     },
     "released_on": "2027-01-02",
     "type": "stocklens_update",
-    "version": "2026-12-41.25"
+    "version": "2026-12-41.27"
   }
 }
