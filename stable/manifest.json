@@ -1,5 +1,5 @@
 {
-  "signature": "tO7dbdczODuFd1haswmIFvOBclsCbD2xfpigH993CdIjAUdQ0eTzzOMln4cAGyKvYEuQpok43AUGP6pN1ssXDw==",
+  "signature": "j4myWW2epxU4LJhp+KKX411fzdJXTPaprgGDykC1KFcHTpnzNles7zPHaIvq56XxPe6J4rnAW83HJZALNn2dDg==",
   "update": {
     "channel": "stable",
     "files": [
@@ -95,8 +95,8 @@
       },
       {
         "path": "launcher.pyw",
-        "sha256": "349dde7515a6203fa3c9bb46e628e262d414ba8f4c6dee8de31edb7eda746a54",
-        "size": 11433
+        "sha256": "893a44e0666cc40d52d5da3dea318365d6dfccfaef1576e05541c89e49a71335",
+        "size": 13871
       },
       {
         "path": "license_activation.py",
@@ -130,7 +130,7 @@
       },
       {
         "path": "pos_core.py",
-        "sha256": "b708f3241f8536a250071730a3c184fb29571aa021236492c424cc89f100481b",
+        "sha256": "0a3397eb3005d314003acdf5bde0bbea603e9fdaaa34c48194655d7e54712012",
         "size": 140065
       },
       {
@@ -473,12 +473,12 @@
     "min_from_version": null,
     "notes_ar": "تصميم موحد جديد لكل الشاشات، شريط حالة سفلي، بحث الصنف آخر صف في البيع والمشتريات، عمود بونص في المشتريات، إدارة أكواد الصنف، قوائم بالكليك اليمين، وإصلاحات واجهات مختفية",
     "package": {
-      "file": "stocklens-2026-12-41.27.zip",
-      "sha256": "bfdbb1c4890601751443f8da5458872a745fb335018d5caac40ee3a11c29d9c8",
-      "size": 17362050
+      "file": "stocklens-2026-12-41.28.zip",
+      "sha256": "fb21f6dd55c06d55a0c71142bd8aa914030dfe3498fdc046bc6ca9bd5c251792",
+      "size": 17362690
     },
     "released_on": "2027-01-02",
     "type": "stocklens_update",
-    "version": "2026-12-41.27"
+    "version": "2026-12-41.28"
   }
 }
