@@ -1,5 +1,5 @@
 {
-  "signature": "V1oZ153iuWwkA+JQzHA5qnyt1ZZFylAhdvEhp6Jd+TO0Gv2M46JLFIfNessnwL2Aj8jC/K4oHxJrDdQFLwgNBw==",
+  "signature": "wKi/QXw3y+XUTA+4pH8YSQsGgz0ctNAKO3o5QAzJwDmdBdQoTu6Ii/i/EVPwgABlxCXkBgCNsT+ueKBmq2teBw==",
   "update": {
     "channel": "stable",
     "files": [
@@ -120,13 +120,13 @@
       },
       {
         "path": "pos_auth.py",
-        "sha256": "7378461ac34569a2f2a9b8914b48d440761fd5d5b7d0ee5a9f8b2eb3d6c1e7e7",
-        "size": 108974
+        "sha256": "826dc4dac00384f76f891b8d62b05d6b349f014001f8dd37c96674fcda692319",
+        "size": 109300
       },
       {
         "path": "pos_core.py",
-        "sha256": "7dda7a43c67bb7eab24cc6255dca5ea07c87a4e43e0744f68abaa20e063231fc",
-        "size": 133266
+        "sha256": "5816b59bfc7a18370ceb0e98e6bf586ae3a6c746a5a52f5d3a9e417cfd68f8f5",
+        "size": 140065
       },
       {
         "path": "pos_live.py",
@@ -135,13 +135,13 @@
       },
       {
         "path": "pos_print.py",
-        "sha256": "2a437597abaf90cdd5a0e0589b6cd56478202a72af322d52a8b0043f211deb6a",
-        "size": 113053
+        "sha256": "1a8bc1001f767c2efe1f0ee84f0594a97bcb6bc562ca7e315b529ae921690bdb",
+        "size": 119579
       },
       {
         "path": "pos_server.py",
-        "sha256": "dd1b1a76e28d8e836c89094dee549f6d1c794d4cc62794508925c72ccdada9cf",
-        "size": 1048334
+        "sha256": "6d9928bfbd40faabac8479ccde9325d6f9d7191b32832b313769ea14c5e6e41c",
+        "size": 1088482
       },
       {
         "path": "qrgen.py",
@@ -202,6 +202,11 @@
         "path": "web/dist/assets/index-B3R_HwU6.js",
         "sha256": "d26932915e3f1eac248823a3baeefe6fce3e1f4b67cc89dad63020515469311d",
         "size": 1430092
+      },
+      {
+        "path": "web/dist/assets/index-B5gvxtj7.css",
+        "sha256": "8aa93dd601f2430c6484183dbfc775eba26b2388877544cc1bdb5bcea7117c72",
+        "size": 879190
       },
       {
         "path": "web/dist/assets/index-BWNY0XBq.css",
@@ -339,6 +344,11 @@
         "size": 1447675
       },
       {
+        "path": "web/dist/assets/index-DigzCGLD.js",
+        "sha256": "61c9b9575e105ceeee0b71c86f2eddd95a5b198aa011c96f8690a88ec9d07a1e",
+        "size": 1448271
+      },
+      {
         "path": "web/dist/assets/index-Dmwa0y33.js",
         "sha256": "446a99f05a655fd0d2d8ccc826fc4377d5448288f9737b8089ef5d0235809e26",
         "size": 1447903
@@ -384,6 +394,11 @@
         "size": 1426777
       },
       {
+        "path": "web/dist/assets/index-w24VzY62.js",
+        "sha256": "d1fee0fbfa08073b0a014ef7eae09ec22cdfb7f507c15e07866355f1ab4e5de7",
+        "size": 1475300
+      },
+      {
         "path": "web/dist/favicon.svg",
         "sha256": "e56ddbe9a28bc4f9d59523f689a5000e98beac9b6d51de20413f09ae4d23d64d",
         "size": 387
@@ -400,7 +415,7 @@
       },
       {
         "path": "web/dist/index.html",
-        "sha256": "a099bd99b946335c5cae846345190e15bd7ff13fa8dca8cbdb3525579aaae87c",
+        "sha256": "f74e3a392bda83645f10adc386ce6213b24307a82cdd78fac65d02917cc0a231",
         "size": 497
       },
       {
@@ -423,12 +438,12 @@
     "min_from_version": null,
     "notes_ar": "تصميم موحد جديد لكل الشاشات، شريط حالة سفلي، بحث الصنف آخر صف في البيع والمشتريات، عمود بونص في المشتريات، إدارة أكواد الصنف، قوائم بالكليك اليمين، وإصلاحات واجهات مختفية",
     "package": {
-      "file": "stocklens-2026-12-41.22.zip",
-      "sha256": "6a3d2a0e78d2034eebb91d50373d60f79e1584e8276c4ad0b63d8a825fbb9f90",
-      "size": 14265018
+      "file": "stocklens-2026-12-41.24.zip",
+      "sha256": "c630ef4ea1be0fe56ca1ecbf506dd8323f3b532dfeeb77c7a695d7f8fd5fb2b4",
+      "size": 15296660
     },
     "released_on": "2027-01-02",
     "type": "stocklens_update",
-    "version": "2026-12-41.22"
+    "version": "2026-12-41.24"
   }
 }
